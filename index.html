@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fábrica Napa — Community Makerspace Initiative</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">Fábrica Napa</a>
+      <nav>
+        <a href="index.html" class="active">Overview</a>
+        <a href="resources.html">Research &amp; Precedents</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>A Community Workshop for Napa</h1>
+    <p class="lead">
+      Fábrica Napa is an early-stage effort to build a shared community makerspace and fabrication lab in Napa, California—providing access to woodworking, prototyping, repair, and craft tools through shared membership, sweat equity, and local partnerships.
+    </p>
+    <p>
+      Before committing to a lease or capital campaign, we are measuring local demand, identifying prospective organizers and instructors, and documenting institutional support.
+    </p>
+
+    <section class="card" id="interest">
+      <h2>Register Interest</h2>
+      <form name="interest" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="interest">
+        <p class="hidden">
+          <label>Do not fill this out: <input name="bot-field"></label>
+        </p>
+
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="zip">ZIP Code</label>
+          <input type="text" id="zip" name="zip" inputmode="numeric" maxlength="10" placeholder="94558">
+        </div>
+
+        <div class="form-group">
+          <label>How would you like to be involved?</label>
+          <div class="checkbox-group">
+            <label><input type="checkbox" name="role" value="Member"> Member</label>
+            <label><input type="checkbox" name="role" value="Mentor/Instructor"> Mentor / Instructor</label>
+            <label><input type="checkbox" name="role" value="Organizer"> Organizer</label>
+            <label><input type="checkbox" name="role" value="Partner/Sponsor"> Partner / Sponsor</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes">Tools, skills, or projects you want to see</label>
+          <textarea id="notes" name="notes" placeholder="Woodworking, 3D printing, electronics, sewing, repair, classes..."></textarea>
+        </div>
+
+        <button type="submit">Submit Interest</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Contact: <a href="mailto:hello@napafabrica.org">hello@napafabrica.org</a> &middot; Napa, CA
+    </div>
+  </footer>
+</body>
+</html>
