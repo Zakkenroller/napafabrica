@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Napa Fabrica — Taller Comunitario y Laboratorio de Creación</title>
+  <meta name="description" content="¿Qué pasaría si Napa tuviera un taller comunitario y laboratorio público de creación? Únete a la iniciativa para construir un espacio compartido en Napa, California.">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <!-- 1. Header / Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="wordmark">NAPA FABRICA</a>
+      <div class="header-meta">
+        <nav class="header-nav" aria-label="Navegación principal">
+          <a href="resources.html" class="nav-link">Investigación y Modelos</a>
+          <a href="../index.html" class="nav-link" lang="en" hreflang="en">English</a>
+        </nav>
+        <span class="location-tag">Napa, California</span>
+        <a href="#participa" class="header-cta">Participa</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Iniciativa de Taller Comunitario</p>
+        <h1>¿Qué pasaría si Napa tuviera un taller comunitario y laboratorio público de creación?</h1>
+        <p class="hero-subhead">
+          Un taller compartido donde vecinos de todas las edades y orígenes puedan construir, reparar y aprender juntos, con acceso a herramientas que pocos podemos tener en casa.
+        </p>
+        <a href="#participa" class="btn-primary">Participa</a>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 3. The Pitch Section -->
+    <section class="pitch-section" aria-label="La Visión">
+      <div class="container">
+        <div class="pitch-column">
+          <p>
+            Imagina un espacio compartido donde cualquier persona —sin importar su edad, nivel de experiencia o ingresos— pueda construir, reparar y aprender junto a otros. Un lugar para convivir, compartir oficios y crear objetos reales hechos a mano: cosas que necesitas, regalos para tus vecinos o productos para vender.
+          </p>
+          <p>
+            La mayoría de las personas no tienen el espacio en el garaje ni el presupuesto para sierras de mesa, fresadoras, impresoras 3D, máquinas CNC, cortadoras láser o equipo de herrería. El equipo compartido elimina esa barrera: les da a los principiantes un lugar para empezar, a los aficionados espacio para crecer y a los artesanos un camino para convertir sus habilidades en una carrera.
+          </p>
+          <p>
+            El Valle de Napa cuenta con grandes recursos y una demanda real de personas con oficios calificados. Un taller público puede servir como incubadora, centro de reparación y espacio de aprendizaje práctico para la próxima generación.
+          </p>
+          <div class="pitch-callout">
+            Estamos reuniendo a creadores locales, personas de oficio, educadores y vecinos para poner esto en marcha. Agrega tu nombre abajo para ayudar a definir los próximos pasos.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 4. Three Roles Section -->
+    <section class="roles-section" aria-label="Formas de participar">
+      <div class="container">
+        <div class="roles-grid">
+          <article class="role-card">
+            <span class="role-number">01</span>
+            <h2>Únete a la lista de interés</h2>
+            <p>Demuestra la demanda local y recibe actualizaciones ocasionales sobre los avances.</p>
+          </article>
+          <article class="role-card">
+            <span class="role-number">02</span>
+            <h2>Comparte herramientas o habilidades</h2>
+            <p>Acompaña a principiantes, imparte talleres o ayuda a conseguir equipo y espacio.</p>
+          </article>
+          <article class="role-card">
+            <span class="role-number">03</span>
+            <h2>Ayuda a organizar</h2>
+            <p>Únete al equipo fundador para definir la estructura, la ubicación y la difusión comunitaria.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="section-divider">
+
+    <!-- 5. Segmented Intake Form Section -->
+    <section id="participa" class="form-section" aria-labelledby="form-heading">
+      <div class="container">
+        <div class="form-header">
+          <h2 id="form-heading">Participa</h2>
+          <p>Toma unos 60 segundos. Tu respuesta ayuda a medir la demanda local y las áreas de interés.</p>
+        </div>
+
+        <div class="form-card">
+          <form
+            id="intake-form"
+            name="interest"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+          >
+            <input type="hidden" name="form-name" value="interest">
+            <input type="hidden" name="language" value="es">
+            <p class="sr-only">
+              <label>No llenes este campo si eres humano: <input name="bot-field"></label>
+            </p>
+
+            <div id="form-error" class="form-error" role="alert"></div>
+
+            <!-- a, b, c) Name, Email, ZIP Code -->
+            <div class="input-grid">
+              <div class="field-group">
+                <label for="full-name" class="field-label">
+                  Nombre <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="full-name"
+                  name="name"
+                  type="text"
+                  class="text-input"
+                  placeholder="Tu nombre completo"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div class="field-group">
+                <label for="email" class="field-label">
+                  Correo electrónico <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  class="text-input"
+                  placeholder="tu@ejemplo.com"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+
+              <div class="field-group">
+                <label for="zip" class="field-label">
+                  Código postal <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="zip"
+                  name="zip"
+                  type="text"
+                  class="text-input"
+                  inputmode="numeric"
+                  pattern="[0-9]{5}(-[0-9]{4})?"
+                  placeholder="94558"
+                  autocomplete="postal-code"
+                  aria-describedby="zip-help"
+                  required
+                >
+                <p id="zip-help" class="helper-text">Verifica la demanda local en Napa para la ciudad y posibles subvenciones.</p>
+              </div>
+            </div>
+
+            <!-- d) Involvement Fieldset -->
+            <fieldset class="form-fieldset">
+              <legend class="form-legend">¿Cómo te gustaría participar?</legend>
+              <div class="checkbox-list">
+                <label class="check-card">
+                  <input type="checkbox" name="involvement" value="Future member / user">
+                  <span>Futuro miembro / usuario</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="involvement" value="Skill-sharer, mentor, or instructor">
+                  <span>Mentor, instructor o voluntario para compartir habilidades</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="involvement" value="Founding / organizing committee">
+                  <span>Comité fundador / organizador</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="involvement" value="Tool, equipment, or space lead">
+                  <span>Contacto para herramientas, equipo o espacio</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="involvement" value="Local business, educator, or nonprofit partner">
+                  <span>Negocio local, educador u organización sin fines de lucro</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- e) Work Areas Fieldset -->
+            <fieldset class="form-fieldset">
+              <legend class="form-legend">¿Qué áreas de trabajo te interesan más?</legend>
+              <div class="checkbox-grid">
+                <label class="check-card">
+                  <input type="checkbox" name="work_areas" value="Woodworking">
+                  <span>Carpintería</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="work_areas" value="Metalworking / Welding">
+                  <span>Metalurgia / Soldadura</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="work_areas" value="3D Printing / CNC / Laser">
+                  <span>Impresión 3D / CNC / Láser</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="work_areas" value="Electronics">
+                  <span>Electrónica</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="work_areas" value="Textiles / Sewing">
+                  <span>Textiles / Costura</span>
+                </label>
+                <label class="check-card">
+                  <input type="checkbox" name="work_areas" value="General / Bike Repair">
+                  <span>Reparación general / Bicicletas</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- f) Optional Open Textarea -->
+            <div class="field-group">
+              <label for="first-project" class="field-label">
+                ¿Qué construirías, repararías o enseñarías primero? <span style="font-weight: 400; color: var(--ink-secondary);">(Opcional)</span>
+              </label>
+              <textarea
+                id="first-project"
+                name="first_project"
+                class="textarea-input"
+                rows="3"
+                placeholder="Ej.: reparar una silla, aprender a soldar, enseñar impresión 3D básica..."
+              ></textarea>
+            </div>
+
+            <!-- g) Submit Button -->
+            <div class="form-actions">
+              <button type="submit" id="submit-btn" class="btn-primary">Agregar mi nombre</button>
+            </div>
+          </form>
+
+          <!-- In-Page Confirmation Panel -->
+          <div id="confirmation-panel" class="confirmation-panel" aria-live="polite">
+            <span class="confirmation-badge">Respuesta registrada</span>
+            <h3>Gracias por agregar tu nombre.</h3>
+            <p style="color: var(--ink-secondary); margin: 0;">
+              Te mantendremos al tanto a medida que Napa Fabrica tome forma, y nos pondremos en contacto contigo si te ofreciste para organizar, enseñar o colaborar.
+            </p>
+
+            <div class="confirmation-summary">
+              <dl id="summary-list"></dl>
+            </div>
+
+            <div id="preview-notice" class="preview-notice">
+              <strong>Modo de vista previa:</strong> Esta página se está ejecutando localmente, por lo que no se enviaron datos a un servidor. Una vez publicada en Netlify, las respuestas se registrarán automáticamente.
+            </div>
+
+            <div class="form-actions">
+              <button type="button" id="reset-btn" class="btn-secondary">Reiniciar / Enviar otra respuesta</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        ¿Preguntas o contactos? <a href="mailto:hello@napafabrica.org" class="footer-link">hello@napafabrica.org</a>
+      </div>
+      <div>
+        Iniciativa comunitaria en etapa inicial en Napa, CA &middot; Napafabrica.org
+      </div>
+    </div>
+  </footer>
+
+  <!-- Minimal Vanilla JS for Form Submission & Preview Feedback -->
+  <script>
+    (function () {
+      const form = document.getElementById('intake-form');
+      const submitBtn = document.getElementById('submit-btn');
+      const errorBox = document.getElementById('form-error');
+      const confirmationPanel = document.getElementById('confirmation-panel');
+      const summaryList = document.getElementById('summary-list');
+      const previewNotice = document.getElementById('preview-notice');
+      const resetBtn = document.getElementById('reset-btn');
+
+      function escapeHTML(str) {
+        const div = document.createElement('div');
+        div.textContent = str;
+        return div.innerHTML;
+      }
+
+      function renderSummary(formData) {
+        const name = formData.get('name') || '';
+        const email = formData.get('email') || '';
+        const zip = formData.get('zip') || '';
+        const involvement = Array.from(form.querySelectorAll('input[name="involvement"]:checked'))
+          .map(el => el.nextElementSibling.textContent.trim());
+        const workAreas = Array.from(form.querySelectorAll('input[name="work_areas"]:checked'))
+          .map(el => el.nextElementSibling.textContent.trim());
+        const project = (formData.get('first_project') || '').trim();
+
+        const rows = [
+          ['Nombre', name],
+          ['Correo', email],
+          ['Código postal', zip],
+          ['Participación', involvement.length ? involvement.join(', ') : 'Interés general'],
+          ['Áreas de trabajo', workAreas.length ? workAreas.join(', ') : 'No especificado']
+        ];
+
+        if (project) {
+          rows.push(['Primer proyecto', project]);
+        }
+
+        summaryList.innerHTML = rows
+          .map(([label, value]) => `<dt>${escapeHTML(label)}</dt><dd>${escapeHTML(value)}</dd>`)
+          .join('');
+      }
+
+      form.addEventListener('submit', async function (event) {
+        event.preventDefault();
+        errorBox.style.display = 'none';
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        const formData = new FormData(form);
+        const encodedBody = new URLSearchParams(formData).toString();
+        const originalBtnText = submitBtn.textContent;
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Enviando...';
+
+        let isPreviewMode = false;
+
+        try {
+          const actionUrl = form.getAttribute('action') || '/es/';
+          const response = await fetch(actionUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: encodedBody
+          });
+
+          if (!response.ok) {
+            isPreviewMode = true;
+          }
+        } catch (err) {
+          isPreviewMode = true;
+        }
+
+        renderSummary(formData);
+        previewNotice.style.display = isPreviewMode ? 'block' : 'none';
+        form.style.display = 'none';
+        confirmationPanel.classList.add('is-visible');
+        confirmationPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalBtnText;
+      });
+
+      resetBtn.addEventListener('click', function () {
+        form.reset();
+        confirmationPanel.classList.remove('is-visible');
+        previewNotice.style.display = 'none';
+        form.style.display = 'block';
+        document.getElementById('full-name').focus();
+      });
+    })();
+  </script>
+</body>
+</html>
